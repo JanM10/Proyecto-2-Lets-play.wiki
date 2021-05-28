@@ -1,3 +1,5 @@
 ## Backtracking
 El Backtracking es una técnica de programacién para hacer búsqueda sistemática a través de todas las configuraciones posibles dentro de un espacio de búsqueda. En Let's Play!, este algoritmo es utilizado para el juego BPGame, donde la máquina adquiere este algoritmo para encontrar el camino más corto desde donde está la bola y donde se requiere llegar, en este caso, la cancha del jugador.
 ## BFS
+## Pathfinding A*
+El algoritmo de pathfinding, es un algoritmo de busqueda que encuentra el camino más corto entre dos puntos. El algoritmo A* utilizauna formula para calcular la ruta mas corta, dicha formula es la siguente: F = G + H. Donde la G representa el coste de movimiento para desplazarse desde el punto de partida hasta una casilla casilla de la cuadrícula. Luego la H representa el coste estimado para desplazarse desde una casilla determinada de la cuadrícula hasta el destino final (heurística). A* mantiene dos estructuras de datos auxiliares, una lista abiertos, en la cual van los nodos que se van a visitar o que se esta visitando en el momento y una lista cerrada para los nodos que ya se visitaron. 
