@@ -6,7 +6,7 @@ Este proyecto se divide en 2 partes, donde se implementan diferentes soluciones 
 ## BPGame
 El BPGame consiste de una cancha de fútbol, jugadores y una bola, con una única modalidad (Jugador vs. Computadora), donde el objetivo es marcar la mayor cantidad de goles en la cancha del contrincante. Es un juego por turnos, donde el jugador se turna con la máquina para lanzar la bola, al estilo de una mesa de billar. 
 ### Funcionalidad
-Cada vez que se inicia el juego, cierta cantidad de jugadores se genera en ambos lados de la cancha aleatoriamente, y éstos son obstáculos donde la bola rebota y no puede pasar. En cada turno, se lanza la bola desde la misma posición que quedó al final de su recorrido. Se puede lanzar con cierta fuerza y ángulo, para así poder anotar la mayor cantidad de puntos.
+Cada vez que se inicia el juego, cierta cantidad de jugadores se genera en ambos lados de la cancha aleatoriamente, y éstos son obstáculos donde la bola rebota y no puede pasar. En cada turno, se lanza la bola desde la misma posición que quedó al final de su recorrido. Se puede lanzar con cierta fuerza y ángulo, para así poder anotar la mayor cantidad de puntos. Se puede escoger la cantidad de jugadores que se van a generar en cada parte de la cancha.
 ## Genetic Puzzle
 El Genetic Puzzle trata de una imagen que el usuario inserta, donde esta se separa en partes iguales y se desordena, como si fuera un rompecabezas de imágenes deslizantes, donde se ordenará automáticamente por la computadora.
 ### Funcionalidad
