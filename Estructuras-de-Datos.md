@@ -1,4 +1,4 @@
-BP Game:
+## BP Game
 Se utilizan objetos que la librería nos brinda, como la forma de circulo para la pelota.
 La misma librería cuenta con estructuras como vectores, los cuales permiten a los objetos moverse por la ventana
 Además el cambio en la dirección de dichos vectores permiten simular los rebotes o también permiten simular la fuerza
