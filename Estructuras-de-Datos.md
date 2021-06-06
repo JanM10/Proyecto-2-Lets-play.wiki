@@ -8,5 +8,5 @@ más claro de los obstáculos, además de tener una superficie divida en cuadros
 La librería de SFML también cuenta con una función llamada "intersecs" que es de getGloalBounds, estas dos funciones permiten
 que los objetos reaccionen entre si y esto haga posible la interacción de la pelota con los obstaculos.
 
-##Arreglos
+## Arreglos
 Ambos juegos utilizan arreglos para poder almacenar datos y mostrarlos en pantalla.
