@@ -10,3 +10,6 @@ Cuando se hicieron las físicas del balón, este lograba rebotar contra las pare
 
 ### En el puzzle, las imágenes no se acoplaban bien
 Al cargar las imagen en el puzzle, esta se colocaba bien en una matriz de 4x4, pero al colocarla en otra de otro tamaño, no se colocaba bien. Se arregló con simplemente cambiar el tamaño de la matriz donde se clickea para mover las piezas del puzzle, de este modo para que se acomode correctamente con sus dimensiones.
+
+### Se activa varias veces el pathfinding y el backtracking
+Aveces cuando se hace un tiro, tanto el pathfinding como el backtracking siguen calculado la ruta cuando no deberia, ya que la ruta unicamente se deberia calcular cuando la velocidad es igual o menor a 0, lo que significa que cuando el balon se encuentra en movimiento no se deberia calcular la ruta.
