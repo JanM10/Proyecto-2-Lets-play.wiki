@@ -9,4 +9,4 @@ La librería de SFML también cuenta con una función llamada "intersecs" que es
 que los objetos reaccionen entre si y esto haga posible la interacción de la pelota con los obstaculos.
 
 ## Arreglos
-Ambos juegos utilizan arreglos para poder almacenar datos y mostrarlos en pantalla.
+Ambos juegos utilizan arreglos para poder almacenar datos y mostrarlos en pantalla, en el BP Game se utiliza para los colores de la cancha y los obstaculos, en el Puzzle Game para mostrar las imagenes en pantalla.
