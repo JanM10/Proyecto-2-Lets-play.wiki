@@ -11,4 +11,4 @@ Cada vez que se inicia el juego, cierta cantidad de jugadores se genera en ambos
 El Genetic Puzzle trata de una imagen que el usuario inserta, donde esta se separa en partes iguales y se desordena, como si fuera un rompecabezas de imágenes deslizantes, donde se ordenará automáticamente por la computadora.
 ### Funcionalidad
 Cada vez que se inserta una imagen, el programa la separa en partes iguales y la desordena, para luego ordenarla de la manera más rápida y sencilla. Existe un tipo de reproductor, donde se puede observar cada paso que el programa toma para llegar a la imagen final.
-![](https://github.com/JanM10/Proyecto-2-Lets-play/blob/master/Proyecto%201%2C%20Datos%202.png)
+![](https://github.com/JanM10/Proyecto-2-Lets-play/blob/master/Proyecto%201%2C%20Datos%202%20(1).png)
